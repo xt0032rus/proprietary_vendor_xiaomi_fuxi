@@ -530,7 +530,7 @@
   </snsc_trigger>
 
   <indoors_no_se>
-        <indoors_no_se_enable>1</indoors_no_se_enable>
+        <indoors_no_se_enable>0</indoors_no_se_enable>
         <indoors_no_se_start_lux>240</indoors_no_se_start_lux>
         <indoors_no_se_end_lux>360</indoors_no_se_end_lux>
         <indoors_no_se_thres>1.2</indoors_no_se_thres>

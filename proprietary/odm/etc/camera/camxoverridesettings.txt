@@ -20,8 +20,8 @@ enableMFLOEMCustomization=TRUE
 isPhyicalMultiCameraSupported=TRUE
 multiCameraEnable=TRUE
 enableMCXPipelineFlushMask=0
-#720P@30 0x01 1080P@30 0x02 1080P@60 0x04 4K@30 0x08
-videoSATSupportedRange=0x03
+#720P@30 0x01 1080P@30 0x02 1080P@60 0x04 4K@30 0x08 4K@60 0x10
+videoSATSupportedRange=0x13
 maxDigitalZoom=30.0
 satFallbackT2W=60:70:445:405|60:70:400:360
 satFallbackW2UW=0:0:999:999|0:0:999:999
@@ -318,7 +318,7 @@ overrideFlashPreviewLightCurrent=90
 multiCameraSWFrameSyncInterval=5
 multiCameraHWSyncMask=0
 multiCameraFPSMatchMask=0x1
-multiCameraFrameSyncMask=0x1
+multiCameraFrameSyncMask=0
 multiCameraExposureTimeMatch=TRUE
 enableExposureTimeMatch=TRUE
 #multiCameraDetectFrameSync=TRUE
