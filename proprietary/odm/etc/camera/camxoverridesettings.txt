@@ -21,7 +21,7 @@ isPhyicalMultiCameraSupported=TRUE
 multiCameraEnable=TRUE
 enableMCXPipelineFlushMask=0
 #720P@30 0x01 1080P@30 0x02 1080P@60 0x04 4K@30 0x08 4K@60 0x10
-videoSATSupportedRange=0x13
+videoSATSupportedRange=0x1F
 maxDigitalZoom=30.0
 satFallbackT2W=60:70:445:405|60:70:400:360
 satFallbackW2UW=0:0:999:999|0:0:999:999
@@ -99,7 +99,7 @@ isVideoFilterSupported=TRUE
 superVideoFilterVersion=1
 
 #VideoBokeh Support Caps
-VideoBokehConfigurations=1@5@30|1@6@30|2@5@30|2@6@30|3@5@30|3@6@30|4@5@30|4@6@30
+VideoBokehConfigurations=1@5@30@6@30@8@30|2@5@30@6@30@8@30|3@5@30@6@30@8@30|4@5@30@6@30@8@30
 
 # portrait repair
 #Bit[0] - UI SAT support default not support
@@ -185,7 +185,7 @@ EnableMdcvSeiMessage=1
 
 #supernight
 #https://xiaomi.f.mioffice.cn/sheets/shtk4rNloLn27Kka49Pv4kfbadu?sheet=4cGUqf
-MIVISuperNightSupportMask=0x3C170717
+MIVISuperNightSupportMask=0x3C170737
 SupernightSEManualEVMask=0x010113F1
 SupernightManualEVMask=0x010113F1
 SupernightSEManualEVMaskForTele=0x010118F1

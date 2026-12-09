@@ -3,6 +3,12 @@
     "NodesList": {
       "Node": [
         {
+            "NodeName": "com.xiaomi.plugin.miaiportraitsupernight",
+            "NodeInstance": "MiAiPortraitSuperNight",
+            "InputFormat": "YUV420_NV12",
+            "OutputFormat": "YUV420_NV12"
+        },
+        {
             "NodeName": "com.xiaomi.plugin.gpu",
             "NodeInstance": "GpuInstance0",
             "InputFormat": "YUV420_NV12",
@@ -40,6 +46,16 @@
             "SrcPort": {
                 "PortId": 0,
                 "NodeInstance": "SourceBuffer"
+            },
+            "DstPort": {
+                "PortId": 0,
+                "NodeInstance": "MiAiPortraitSuperNight"
+            }
+        },
+        {
+            "SrcPort": {
+                "PortId": 0,
+                "NodeInstance": "MiAiPortraitSuperNight"
             },
             "DstPort": {
                 "PortId": 0,

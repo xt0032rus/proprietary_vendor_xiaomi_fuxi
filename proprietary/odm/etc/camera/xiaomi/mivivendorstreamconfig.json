@@ -190,10 +190,10 @@
                 "MialgoOpMode": 32773,
                 "LensFacing": 1,
                 "Signature": "SingleFront",
-                "BufferLimitCnt": 3,
+                "BufferLimitCnt": 8,
                 "FlushWaitTimeMs": 4000,
-                // 0001 0010, 0x12, vendorMfnr/hdr
-                "FeatureMask" : 18,
+                // 0001 0001 0010, 0x112, vendorMfnr/hdr/sn
+                "FeatureMask" : 274,
                 "StreamConfig": [
                     // yuv stream for front single camera
                     {
