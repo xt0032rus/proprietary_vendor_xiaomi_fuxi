@@ -1229,3 +1229,9 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libmialgo_night_align_cdsp_skel_so \
     android.hardware.camera.provider@2.7-virtual-camera-service \
     vendor.qti.camera.provider-service_64
+
+# Sensors (Light compensation)
+PRODUCT_PACKAGES += \
+    libdispconfig-xiaomi \
+    libssccalapi@2.0 \
+    vendor.xiaomi.sensor.citsensorservice@2.0-impl
