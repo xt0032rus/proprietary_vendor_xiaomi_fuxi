@@ -248,7 +248,7 @@
   </dxo_nightview_2>
 
   <dxo_nightview_3 feature="tele" enable="true">
-      <dxo_nightview_extreme_dark_lux>405.0</dxo_nightview_extreme_dark_lux>
+      <dxo_nightview_extreme_dark_lux>375.0</dxo_nightview_extreme_dark_lux>
       <dxo_nightview_noface_param>
             <dxo_nightview_lux_range1>
                   <se_lux_index_start>280</se_lux_index_start>
