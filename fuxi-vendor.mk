@@ -1134,8 +1134,6 @@ PRODUCT_PACKAGES += \
     libhdr_stub \
     libhme \
     libipebpsstriping \
-    libipebpsstriping170 \
-    libipebpsstriping480 \
     libisphwsetting \
     libjpege \
     libmctfengine_stub \

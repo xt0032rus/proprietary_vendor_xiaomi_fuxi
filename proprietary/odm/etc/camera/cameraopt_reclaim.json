@@ -1,5 +1,29 @@
 {
     "CameraReclaim": {
+        "support": {
+            "lmkd_cammode_enable": true,
+            "adj_swap_support": false,
+            "deep_kill_support": false,
+            "support_force_page_out": true,
+            "dynamics_zone_watermark_support": false,
+            "trim_memory_support": true,
+            "gps_protect_list_support": true
+        },
+        "threshold": {
+            "skip_task": 4,
+            "skip_task_lower": 1,
+            "3rd_skip_task_lower": 2,
+            "adj_threshold": 50,
+            "kill_tag": 15,
+            "3rd_kill_tag": 7,
+            "protect_locktask_num": 2,
+            "lowerAdj_freeMem_threshold": 614400,
+            "filepage_reclaim_flag": 1,
+            "restart_kill_duration": 2000,
+            "dynamics_zone_watermark_value": -1,
+            "reclaim_thermal_threshold": 54,
+            "sys_app_rss_diff": 68267
+        },
         "killonce_configs" : [
             {
                 "name": "kill_policy",
@@ -29,11 +53,21 @@
                         "10": 900
                     },
                     "deepkill_policy" : {
-                        "200": 4,
-                        "101": 8,
-                        "51": 16,
-                        "50": 32
+                        "251": 2,
+                        "101": 4,
+                        "51": 8
                     }
+                }
+            },
+            {
+                "name":"rekill_policy",
+                "config" : {
+                    "max_kill_count": 3,
+                    "killed_benefit_threshold": 153600,
+                    "lowadj_killed_benefit_threshold": 307200,
+                    "lowadj_interval_ms" : 60000,
+                    "reset_interval_ms" : 120000,
+                    "lowadj" : 250
                 }
             }
         ],
@@ -288,6 +322,13 @@
         }
     },
     "CameraReclaim_8Gmem": {
+        "threshold": {
+            "skip_task": 1,
+            "skip_task_lower": 1,
+            "lowerAdj_freeMem_threshold": 153600,
+            "protect_locktask_num": 1,
+            "protect_gametask_num": 1
+        },
         "killonce_configs" : [
             {
                 "name": "kill_policy",
@@ -302,8 +343,8 @@
                         "1843200": 800
                     },
                     "free_mem": {
-                        "204800": 702,
-                        "327680": 800,
+                        "204800": 400,
+                        "327680": 702,
                         "512000": 900
                     },
                     "some_psi": {
@@ -317,11 +358,21 @@
                         "10": 900
                     },
                     "deepkill_policy" : {
-                        "200": 4,
-                        "101": 8,
-                        "51": 16,
-                        "50": 32
+                        "251": 2,
+                        "101": 4,
+                        "50": 8
                     }
+                }
+            },
+            {
+                "name":"rekill_policy",
+                "config" : {
+                    "max_kill_count": 3,
+                    "killed_benefit_threshold": 153600,
+                    "lowadj_killed_benefit_threshold": 307200,
+                    "lowadj_interval_ms" : 60000,
+                    "reset_interval_ms" : 120000,
+                    "lowadj" : 250
                 }
             }
         ],
